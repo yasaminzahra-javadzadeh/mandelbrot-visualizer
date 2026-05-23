@@ -2,40 +2,30 @@
 
 ## Overview
 
-This project is a C-based Mandelbrot Set visualizer and animation generator. It reads configuration commands, generates fractal images frame-by-frame, and exports bitmap outputs that can be combined into animations or videos.
+This project is a Mandelbrot Set visualizer and animation generator written in C.
 
-The project demonstrates:
-
-- Low-level programming in C
-- Image generation and bitmap manipulation
-- Fractal mathematics and visualization
-- Command-based rendering workflows
-- File handling and memory management
-- Procedural graphics generation
-
-This repository is a strong portfolio project because it combines mathematical visualization with systems-level programming.
+The program generates fractal images frame-by-frame using configurable commands and exports the results as bitmap images. The project demonstrates procedural graphics generation, fractal rendering, bitmap manipulation, and command-driven animation workflows.
 
 ---
 
 # Features
 
 - Mandelbrot Set rendering
-- Dynamic zooming into fractals
+- Fractal zooming
 - Rotation support
-- Camera/center movement
-- Animation frame generation
+- Camera movement
 - Bitmap image export
+- Frame-by-frame animation generation
 - Configurable rendering commands
-- Video demonstration included
 
 ---
 
 # Technologies Used
 
 - C
-- Bitmap image generation
-- Command-line execution
+- Bitmap image processing
 - Fractal mathematics
+- Command-line execution
 
 ---
 
@@ -44,60 +34,32 @@ This repository is a strong portfolio project because it combines mathematical v
 ```text
 finalproject/
 │
-├── main.c                 # Main application entry point
-├── defs.h                 # Shared definitions and structures
-├── utils.h                # Utility functions
-├── image_utils.h          # Image processing helpers
-├── mandelbrotset.h        # Mandelbrot rendering logic
-├── play.cfg               # Example configuration file
-├── play2.cfg              # Additional configuration example
-├── music.wav              # Audio used in demo
-├── finalproject.mp4       # Project demonstration video
-└── a.exe                  # Compiled executable
+├── main.c
+├── defs.h
+├── utils.h
+├── image_utils.h
+├── mandelbrotset.h
+├── play.cfg
+├── play2.cfg
+├── music.wav
+├── finalproject.mp4
+└── a.exe
 ```
 
 ---
 
 # How It Works
 
-The application:
+The program reads rendering commands from configuration files and generates Mandelbrot Set animation frames accordingly.
 
-1. Reads configuration commands
-2. Generates Mandelbrot Set frames
-3. Applies transformations such as:
-   - Zoom
-   - Rotation
-   - Center movement
-   - Scene changes
-4. Exports generated bitmap frames
-5. Creates smooth fractal animations
+Supported operations include:
 
----
+- Zoom
+- Rotation
+- Center movement
+- Scene transitions
 
-# Example Commands
-
-The program supports commands such as:
-
-- `Zoom`
-- `Rotate`
-- `Center`
-- `Hold`
-- `Room`
-
-These commands allow the rendering parameters and camera position to change dynamically over time.
-
----
-
-# Learning Outcomes
-
-Through this project, I practiced:
-
-- Procedural image generation
-- Working with bitmap image formats
-- Memory management in C
-- Structuring medium-sized C projects
-- Parsing and executing command workflows
-- Mathematical visualization
+Generated frames are exported as bitmap images.
 
 ---
 
@@ -106,22 +68,7 @@ Through this project, I practiced:
 The repository includes:
 
 - Example configuration files
-- Rendered outputs
 - A demonstration video (`finalproject.mp4`)
-
----
-
-# Future Improvements
-
-Potential future improvements include:
-
-- Multithreaded rendering
-- GPU acceleration
-- Real-time interactive viewer
-- Color palette customization
-- Higher resolution rendering
-- Direct video export support
-- GUI implementation
 
 ---
 
@@ -130,7 +77,6 @@ Potential future improvements include:
 ## Requirements
 
 - GCC compiler
-- Windows/Linux terminal
 
 ## Compile
 
@@ -146,22 +92,19 @@ gcc main.c -o mandelbrot
 
 ---
 
-# Suggested Repository Names
+# Future Improvements
 
-- `mandelbrot-visualizer`
-- `fractal-animation-engine`
-- `mandelbrot-renderer-c`
-
----
-
-# Resume Description
-
-Developed a Mandelbrot Set visualization and animation engine in C featuring configurable camera movement, zooming, bitmap rendering, and procedural fractal generation.
+- Multithreaded rendering
+- GPU acceleration
+- Real-time interactive viewer
+- Higher resolution rendering
+- Custom color palettes
 
 ---
 
 # Author
 
-Your Name
+YasaminZahra Javadzadeh
 
-Computer Science Student
+Computer Engineering Student  
+Iran University of Science and Technology
